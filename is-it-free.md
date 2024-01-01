@@ -1,0 +1,1 @@
+yes it is open source and free to use no copyright 
